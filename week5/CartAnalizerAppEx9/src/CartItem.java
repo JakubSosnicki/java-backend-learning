@@ -4,6 +4,15 @@ public class CartItem {
     private int quantity;
 
     public CartItem(String productName, double price, int quantity) {
+        if (productName == null) {
+            throw new IllegalArgumentException();
+        }
+        if (price <= 0) {
+            throw new IllegalArgumentException();
+        }
+        if (quantity < 0){
+            throw new IllegalArgumentException();
+        }
         this.productName = productName;
         this.price = price;
         this.quantity = quantity;
@@ -24,4 +33,6 @@ public class CartItem {
     public double totalItemPrice () {
         return quantity*price;
     }
+
+
 }
