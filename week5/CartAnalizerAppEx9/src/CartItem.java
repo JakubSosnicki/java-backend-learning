@@ -20,4 +20,8 @@ public class CartItem {
     public int getQuantity() {
         return quantity;
     }
+
+    public double totalItemPrice () {
+        return quantity*price;
+    }
 }
