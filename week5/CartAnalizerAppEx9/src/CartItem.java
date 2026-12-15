@@ -1,17 +1,17 @@
 public class CartItem {
-    private String productName;
-    private double price;
-    private int quantity;
+    private final String productName;
+    private final double price;
+    private final int quantity;
 
     public CartItem(String productName, double price, int quantity) {
-        if (productName == null) {
-            throw new IllegalArgumentException();
+        if (productName == null || productName.isBlank()) {
+            throw new IllegalArgumentException("Product name cannot be null or blank");
         }
-        if (price <= 0) {
-            throw new IllegalArgumentException();
+        if (price < 0 || Double.isFinite(price)) {
+            throw new IllegalArgumentException("Price cannot be negative, zero, infinity or NaN");
         }
-        if (quantity < 0){
-            throw new IllegalArgumentException();
+        if (quantity <= 0){
+            throw new IllegalArgumentException("Quantity must be positive number");
         }
         this.productName = productName;
         this.price = price;
@@ -31,7 +31,7 @@ public class CartItem {
     }
 
     public double totalItemPrice () {
-        return quantity*price;
+        return quantity * price;
     }
 
 
