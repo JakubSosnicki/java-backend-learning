@@ -1,4 +1,5 @@
 public class CartItem {
+
     private final String productName;
     private final double price;
     private final int quantity;
