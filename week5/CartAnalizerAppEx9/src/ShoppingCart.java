@@ -10,4 +10,12 @@ public class ShoppingCart {
         this.customerName = customerName;
         this.id = id;
     }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getCustomerName() {
+        return customerName;
+    }
 }
