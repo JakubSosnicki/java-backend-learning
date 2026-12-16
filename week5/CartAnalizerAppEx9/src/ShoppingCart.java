@@ -18,4 +18,8 @@ public class ShoppingCart {
     public String getCustomerName() {
         return customerName;
     }
+
+    public boolean addItem (CartItem newItem) {
+        return items.add(newItem);
+    }
 }
