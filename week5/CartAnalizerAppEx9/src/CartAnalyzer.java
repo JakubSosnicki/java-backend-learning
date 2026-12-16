@@ -1,13 +1,14 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class CartAnalyzer {
-    public List<ShoppingCard> cardList = new ArrayList;
+    public List<ShoppingCart> cardList;
 
-    public CartAnalyzer(List<ShoppingCard> cardList) {
+    public CartAnalyzer(List<ShoppingCart> cardList) {
         this.cardList = cardList;
     }
 
-    public List<ShoppingCard> getCardList() {
+    public List<ShoppingCart> getCardList() {
         return cardList;
     }
 }
