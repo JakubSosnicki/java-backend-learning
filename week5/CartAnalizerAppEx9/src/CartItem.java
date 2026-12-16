@@ -35,5 +35,12 @@ public class CartItem {
         return quantity * price;
     }
 
-
+    @java.lang.Override
+    public java.lang.String toString() {
+        return "CartItem{" +
+                "productName='" + productName + '\'' +
+                ", price=" + price +
+                ", quantity=" + quantity +
+                '}';
+    }
 }
