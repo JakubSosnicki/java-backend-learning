@@ -4,6 +4,12 @@ public class CartItem {
     private final double price;
     private final int quantity;
 
+    /**
+     * Validation implements bussines logic
+     * @param productName
+     * @param price
+     * @param quantity
+     */
     public CartItem(String productName, double price, int quantity) {
         if (productName == null || productName.isBlank()) {
             throw new IllegalArgumentException("Product name cannot be null or blank");
